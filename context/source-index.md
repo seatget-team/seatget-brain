@@ -2,6 +2,11 @@
 
 | 확인할 내용 | 원본 |
 | --- | --- |
+| 스터디 목적, 범위, 역할 분담, 진행 단계 | [project-overview.md](project-overview.md) |
+| 풀어야 할 문제, 데이터 규모, 실험 계획 | [problems-and-experiments.md](problems-and-experiments.md) |
+| 측정 도구와 지표 | [measurement.md](measurement.md) |
+| 좌석 상태 전이와 반드시 지켜야 할 규칙(I1~I5) | 서비스 저장소 `docs/state-model.md` |
+| 프로젝트 용어 | [glossary.md](glossary.md) |
 | 제품 요구사항, API, ERD | 서비스 저장소 `docs/` |
 | SeatGet에 적용한 기술 선택 근거 | 서비스 저장소 `docs/adr/` |
 | 부하 스크립트, 실행 조건과 결과 | 서비스 저장소 `experiments/` |
